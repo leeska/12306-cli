@@ -1,0 +1,10 @@
+12306-cli
+
+This project is a pure CLI rewrite inspired by and partially adapted from:
+
+  12306-mcp
+  https://github.com/Joooook/12306-mcp
+  Copyright (c) 2025 Jok
+  Licensed under the MIT License
+
+The original project implements a Model Context Protocol (MCP) server for querying China Railway 12306 ticket information. This project removes MCP server dependencies and provides a human/script-friendly command line interface while retaining compatible 12306 public API query and parsing behavior.
