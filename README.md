@@ -17,11 +17,24 @@
 
 ## 安装
 
+### 直接从 GitHub 安装（当前可用）
+
 ```bash
-npm install -g 12306-cli
+npm install -g github:leeska/12306-cli
 ```
 
-或源码安装：
+> npm 公共仓库中的无 scope 包名 `12306-cli` 已被其他项目占用，因此
+> `npm install -g 12306-cli` 安装的不是本项目。
+
+### 从 npm 安装
+
+本项目发布到 npm 后，可使用 scoped 包名安装；安装后的命令仍是 `12306`：
+
+```bash
+npm install -g @leeska/12306-cli
+```
+
+### 从源码安装：
 
 ```bash
 git clone https://github.com/leeska/12306-cli.git
